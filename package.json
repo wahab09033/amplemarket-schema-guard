@@ -1,0 +1,14 @@
+{
+  "name": "amplemarket-schema-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Duo Inbox LLM thread schema guard, multichannel sequence deduplication lock, and CRM sync console for Amplemarket.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/security.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
